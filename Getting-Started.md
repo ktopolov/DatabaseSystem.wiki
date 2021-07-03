@@ -2,7 +2,7 @@
 If developing on a Windows machine, we can create and run a Linux virtual machine by installing WSL (Windows Subsystem Linux) version 2 with this link: https://docs.microsoft.com/en-us/windows/wsl/install-win10.
 
 ## Other Softwares/g++
-To install the C compiler gcc and c++ compiler g++, simply run:
+Once in a Linux environment, to install the C compiler gcc and c++ compiler g++, simply run:
 
 *  Update repo packages: `sudo apt update`
 *  Install GCC: `sudo apt install gcc g++ cmake codelite git-all`
