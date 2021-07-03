@@ -2,7 +2,8 @@
 *  [Install WSL](#Download-WSL-for-Windows) (only if working on Windows machine. If on Linux already, no need)
 *  [Install Required Software](#Install-Required-Software)
 *  [Set up SSH](#Setting-up-SSH-for-Git)  
-*  [Configure Git](#Configuring-Git)
+*  [Configure Git](#Configuring-Git)  
+*  [Enabling X11](#Enabling-X11)
   
 ## Download WSL for Windows
 If developing on a Windows machine, we can create and run a Linux virtual machine by installing WSL (Windows Subsystem Linux) version 2 with this link: https://docs.microsoft.com/en-us/windows/wsl/install-win10.
@@ -54,4 +55,7 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-
+## Enabling X11
+With only a WSL command line, we cannot use any graphical applications. However, we can use an X11 server (VcXsrv, XMing, Exceed, etc.) to forward the graphical output to our windows machine to view it. We will choose VcXsrv because it has good support and is open-source.  
+  
+Download VcXsrv installer from https://sourceforge.net/projects/vcxsrv/. Open installer and hit next ... finish until done (use all defaults). After installing, search `XLaunch` in the windows start menu. Select all defaults.
