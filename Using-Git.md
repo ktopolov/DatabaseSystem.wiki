@@ -7,7 +7,7 @@ Git can seem complicated, but most of the commands are fairly basic and will bec
 *  `git checkout branch_name`: If checking out a remote branch, do NOT include the `remote/` in front of the name. 
 *  'git status': Shows any new files/directories that have been added or altered. Use this prior to commiting.
 *  `git add <filename>` or `git add <directory>`: Add an altered file or directory to the stage, such that when you commit it will include these files
-*  `git commit -m "Message goes here`: Commit files added to stage and include a commit message describing the changes made. This makes a local instantaneous snapshot of the repository
+*  `git commit -m "Message goes here"`: Commit files added to stage and include a commit message describing the changes made. This makes a local instantaneous snapshot of the repository
 *  `git push`: Push local (committed) repository to the remote branch
 *  `git pull`: Pull any changes from remote repository to local branch
 
