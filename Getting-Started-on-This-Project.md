@@ -1,7 +1,13 @@
+## There are many steps needed to get started on this project:
+*  [Install WSL](#Download-WSL-for-Windows) (only if working on Windows machine. If on Linux already, no need)
+*  [Install Required Software](#Install-Required-Software)
+*  [Set up SSH](#Setting-up-SSH-for-Git)  
+*  [Configure Git](#Configuring-Git)
+  
 ## Download WSL for Windows
 If developing on a Windows machine, we can create and run a Linux virtual machine by installing WSL (Windows Subsystem Linux) version 2 with this link: https://docs.microsoft.com/en-us/windows/wsl/install-win10.
 
-## Other Softwares/g++
+## Install Required Software
 Once in a Linux environment, to install the C compiler gcc and c++ compiler g++, simply run:
 
 *  Update repo packages: `sudo apt update`
@@ -9,7 +15,7 @@ Once in a Linux environment, to install the C compiler gcc and c++ compiler g++,
   
 This will get the gcc (C) and g++ (C++) compilers, the CMake build system and the CodeLite IDE, and Git version control software.
 
-## Setting up SSH on Linux
+## Setting up SSH for Git
 SSH allows GitHub to ensure secure communication is made to the repository. To use SSH for Git, we must generate a private and public SSH key, add this to our `ssh-agent` such that it can send this key whenever communicating via SSH, and thne add this key to our GitHub profile so it can match the key to our profile. See the following link for detailed instructions:
 https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent  
 
@@ -41,7 +47,7 @@ I see:
 ```
 Hi ktopolov! You've successfully authenticated, but GitHub does not provide shell access.
 ```
-## Setting up Git
+## Configuring Git
 Assuming you have installed Git and properly connected your SSH key to your local SSH agent and to GitHub, you must configure your local Git to tell it who you are:
 ```
 git config --global user.email "you@example.com"
