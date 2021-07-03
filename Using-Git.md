@@ -1,5 +1,5 @@
 ## Basic Commands
-Git can seem complicated, but most of the commands are fairly basic and will become repetitive over time.
+Git can seem complicated, but most of the commands are fairly basic and will become repetitive over time.  
 **Setup Repo/Branch**
 *  `git clone <repository_address>`: Clone contents of a remote repository to local machine.  
     *  On GitHub, a repository always shows a green button that says `Clone`. Copy the link (the SSH link) and then past this in the `<repository_address>` spot.
