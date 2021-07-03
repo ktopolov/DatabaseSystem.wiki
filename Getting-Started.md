@@ -1,4 +1,3 @@
-# Getting Started  
 ## WSL
 Download and install WSL (Windows Subsystem Linux) with this link: https://docs.microsoft.com/en-us/windows/wsl/install-win10. This will allow you to run Linux operating system on Windows as a virtual machine.  
 
