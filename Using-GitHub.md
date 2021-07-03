@@ -13,7 +13,6 @@ To create a branch:
 *  Click on `Create branch: <new_branch> from <base_branch>`
 
 
-
 ## Pull Requests
 
 
