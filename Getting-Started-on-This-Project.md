@@ -70,4 +70,10 @@ Now the WLS window is ready to send things to the server. To test:
 *  `sudo apt-get install x11-apps`  
 *  `xcalc`  
   
-If not working, open `Windows Firewall` and ensure that VcXsrv is allowed for both private and public.
+If not working, open `Windows Firewall` and ensure that VcXsrv is allowed for both private and public.  
+  
+**Automate This**: Open your `~/.bashrc` file which runs on every instantiation of a shell and add:  
+```
+export DISPLAY=<IP_ADDRESS>:0.0
+export LIBGL_ALWAYS_INDIRECT=1
+```
