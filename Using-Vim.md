@@ -6,3 +6,5 @@ Vim is a text editor which is widely used in Linux environments. Here are a few 
 *  To save work, exit Insert mode and use `:w`. To close the file, use `:q`. Both can be done in one shot using `:wq`, where the order matters!  
 *  If you make changes and do not want to write them, use `:q!` to force quit.
 *  To change the color scheme using the default schemes, open any file in vim. Once inside the file, type `:colorscheme <scheme>` or just `colo <scheme>`. To see all color scheme options, hit tab twice
+
+Sometimes we are editing a fiile and want to jump back to the command line really quick and resume editing without losing our progress. To put VIM into the background temporarily, use `CTRL` + `Z`. Do whatever you need, and then type `fg` to bring VIM back up to the foreground.
