@@ -68,4 +68,6 @@ To use X11 forwarding, search `XLaunch` in the windows start menu. Select all de
 *  Next do `export LIBGL_ALWAYS_INDIRECT=1`  
 Now the WLS window is ready to send things to the server. To test:  
 *  `sudo apt-get install x11-apps`  
-*  `xcalc`
+*  `xcalc`  
+  
+If not working, open `Windows Firewall` and ensure that VcXsrv is allowed for both private and public.
