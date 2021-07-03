@@ -1,14 +1,8 @@
 ## Alias
 
-## VIM Default Colorscheme
-Create a VIM RC file in your user home directory:
-```
-vim ~/.vimrc
-```
+## BASH RC
 
-Insert the following line:
-```
-colorscheme <colorscheme>
-```
+## ECHO
+
 
 
