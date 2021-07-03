@@ -5,3 +5,4 @@ Vim is a text editor which is widely used in Linux environments. Here are a few 
 *  To enter Insert mode, type `i`. To escape insert mode, hit `esc` key.  
 *  To save work, exit Insert mode and use `:w`. To close the file, use `:q`. Both can be done in one shot using `:wq`, where the order matters!  
 *  If you make changes and do not want to write them, use `:q!` to force quit.
+*  To change the color scheme using the default schemes, open any file in vim. Once inside the file, type `:colorscheme <scheme>` or just `colo <scheme>`. To see all color scheme options, hit tab twice
