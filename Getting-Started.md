@@ -41,4 +41,11 @@ I see:
 ```
 Hi ktopolov! You've successfully authenticated, but GitHub does not provide shell access.
 ```
+## Setting up Git
+Assuming you have installed Git and properly connected your SSH key to your local SSH agent and to GitHub, you must configure your local Git to tell it who you are:
+```
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+```
+
 
