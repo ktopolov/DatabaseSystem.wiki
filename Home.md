@@ -1,0 +1,1 @@
+Welcome to the Wiki page for this project, where the goal is to show you how t get started working on the project, how to work with each of the required softwares, etc.
