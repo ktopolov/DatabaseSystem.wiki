@@ -61,9 +61,11 @@ With only a WSL command line, we cannot use any graphical applications. However,
 Download VcXsrv installer from https://sourceforge.net/projects/vcxsrv/. Open installer and hit next ... finish until done (use all defaults).
 
 To use X11 forwarding, search `XLaunch` in the windows start menu. Select all defaults and continue. Once done, in the bottom right of the screen (where a flash drive would appear if plugged in) you should see an X11 server icon.  
-*  Find Windows machine IP address using `ipconfig` in terminal. Mine is `192.168.56.1`  
+*  Find Windows machine IP address using `ipconfig` in terminal. Mine is `192.168.56.1`. Look for the IPv4 address!  
 *  Open WSL Linux terminal  
 *  Type `export DISPLAY=<IP_ADDRESS>:0.0`  
     *  For me,  `export DISPLAY=192.168.56.1:0.0`
 *  Next do `export LIBGL_ALWAYS_INDIRECT=1`  
-Now the WLS window is ready to send things to the server. To test, try to open an app like `gedit`
+Now the WLS window is ready to send things to the server. To test:  
+*  `sudo apt-get install x11-apps`  
+*  `xcalc`
