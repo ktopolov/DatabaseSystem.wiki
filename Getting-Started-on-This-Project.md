@@ -66,4 +66,4 @@ To use X11 forwarding, search `XLaunch` in the windows start menu. Select all de
 *  Type `export DISPLAY=<IP_ADDRESS>:0.0`  
     *  For me,  `export DISPLAY=192.168.56.1:0.0`
 *  Next do `export LIBGL_ALWAYS_INDIRECT=1`  
-Now the WLS window is ready to send things to the server.
+Now the WLS window is ready to send things to the server. To test, try to open an app like `gedit`
