@@ -4,6 +4,7 @@
 *  [Set up SSH](#Setting-up-SSH-for-Git)  
 *  [Configure Git](#Configuring-Git)  
 *  [Enabling X11](#Enabling-X11)
+*  [Installing Anaconda](#Install-Anaconda)
   
 ## Download WSL for Windows
 If developing on a Windows machine, we can create and run a Linux virtual machine by installing WSL (Windows Subsystem Linux) version 2 with this link: https://docs.microsoft.com/en-us/windows/wsl/install-win10.
@@ -77,3 +78,15 @@ If not working, open `Windows Firewall` and ensure that VcXsrv is allowed for bo
 export DISPLAY=<IP_ADDRESS>:0.0
 export LIBGL_ALWAYS_INDIRECT=1
 ```
+
+## Install Anaconda
+It is useful to have Anaconda installed for this project to obtain the required dependencies. See https://gist.github.com/kauffmanes/5e74916617f9993bc3479f401dfec7da for detailed instructions. Assuming you have already installed WSL:  
+* Go to https://repo.continuum.io/archive to find the list of Anaconda releases  
+*  Select the release you want. I have a 64-bit computer, so I chose the latest release ending in x86_64.sh. If I had a 32-bit computer, I'd select the x86.sh version. If you accidentally try to install the wrong one, you'll get a warning in the terminal. I chose `Anaconda3-2021.05-Linux-x86_64.sh`.
+*  From the terminal run wget https://repo.continuum.io/archive/[YOUR VERSION]. Example: $ wget https://repo.continuum.io/archive/Anaconda3-5.2.0-Linux-x86_64.sh
+Run the installation script: $ bash Anaconda[YOUR VERSION].sh ($ bash Anaconda3-5.2.0-Linux-x86_64.sh)
+Read the license agreement and follow the prompts to accept. When asks you if you'd like the installer to prepend it to the path, say yes.  
+*  Close the terminal and reopen it to reload .bash configs.
+To test that it worked, run `$ which python`. It should print a path that has anaconda in it. Mine is `/home/ktopolov/anaconda3/bin/python`.
+*  Test by trying to open jupyter, type `$ jupyter notebook --no-browser`. The no browser flag will still run Jupyter on port 8888, but it won't pop it open automatically, which is good if you do not have X11 forwarding setup yet.
+
