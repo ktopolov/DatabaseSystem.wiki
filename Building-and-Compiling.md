@@ -16,8 +16,9 @@ project(Database)
 # This will produce an executable file from main.cpp with same name as PROJECT_NAME variable
 add_executable(outfile.o main.cpp)
 ```
-* Run `cmake -S ./src/ -B ./build/` to have CMake generate a makefile from the `src/` folder's `CMakeLists.txt` file and set the target to the `./build/` folder, where a `outfile.o` will be created. If this folder does not already exist, it will be created in the next step.
 
-* Navigate to the build folder configured above with the `-B` flag. Run `make` to build and compile target(s)
+The workflow is:
+* If any files have been moved/added or this is your first time, run `cmake -S <PATH_TO_TOP_LEVEL_CMakeLists.txt> -B <DESIRED_BUILD_DIR>` to have CMake generate a makefile. The `-S` flag tells CMake where is the first CMAleLists.txt file to look at. The `-B` flag tells it where the desired build directory is, and it will put the make files there. If the `-B` directory does not yet exist, it will be created.
+*  Once the make files exist, to build the project trun `make -C <{PATH_TO_BUILD_DIR>`, which will make the project.
 
-To test whether this worked, try to run `.build/outfile.o`
+In the above example, there should be a `outfile.o` in the build directory that can be run
