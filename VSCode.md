@@ -3,14 +3,15 @@ Visual studio code is a lightweight editor with plugins available to run and deb
 Download link is here: https://code.visualstudio.com/download  
   
 **Download These Extensions**  
-*  C/C++
-*  CMake
-*  Python  
-*  Code Runner  
-  
+*  C/C++ : C++ debugging, syntax highlighting etc.
+*  CMake : Build system for C++  
+*  CMake Tools : Build system for C++
+*  Python : Debugging and syntax
+*  Code Runner : Run code from various languages 
+*  Jupyter : Jupyter notebook Python support  
 These will grab you some other packages automatically as well.  
   
-To configure your VSCode, go to the **settings** button in the bottom left. Then click **settings**. You can select the desired options. Alternatively, you can click "Edit in settings.json", a file stored within the `.vscode/` directory automativally. This file is updated whenever you change your settings using the GUI. Directly editing this file is a good way to change settings from default. An example is shown here:  
+To configure your VSCode, go to the **settings** button in the bottom left. Then click **settings**. You can select the desired options. Alternatively, you can click "Edit in settings.json", a file stored within the `.vscode/` directory automatically. Third option is click `CTRL + SHIFT + P` and type "Settings.json"; you'll see the option come up. This file is updated whenever you change your settings using the GUI. Directly editing this file is a good way to change settings from default. An example is shown here:  
 ```
 *** settings.json *** (NOT PART OF FILE)
 
@@ -19,19 +20,29 @@ To configure your VSCode, go to the **settings** button in the bottom left. Then
     "workbench.editorAssociations": {
         "*.ipynb": "jupyter.notebook.ipynb"
     },
-    "editor.formatOnSave": true, // Format code to look nice on saving
-    "code-runner.showExecutionMessage": false // only print program output, not the actual run command
+    "python.defaultInterpreterPath": "~/anaconda3/bin/python",
+    "editor.formatOnSave": true // Format code to look nice on saving
 }
 ```
   
-To create a Python virtual environment (where you will download a specific version of Python and sub-packages), use:  
+## Python Setup  
+Select default virtual environment. I have Anaconda and this Python venv should be on my system path. I run:  
 ```
-# macOS/Linux
-# You may need to run sudo apt-get install python3-venv first
-python3 -m venv <PATH_AND_NAME_FOR_VENV>
+which python
+```
 
-# Windows
-# You can also use py -3 -m venv .venv
-python -m venv <PATH_AND_NAME_FOR_VENV>
+Output is:  
 ```
-This will allow you to control which packages your software relies on.
+/home/ktopolov/anaconda3/bin/python
+```
+
+Then I add the path to the venv in my `settings.json` as:  
+```python
+{
+    "python.defaultInterpreterPath": "/home/ktopolov/anaconda3/bin/python"
+}
+```
+
+I then want to create a debug configuration to debug Python files.
+
+## TODO: Launch.json for Python and C++, CLI Args, etc.
